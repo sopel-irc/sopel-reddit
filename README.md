@@ -28,6 +28,10 @@ _Note: Running the test suite with `pytest -v tests/` requires both
 
 ```ini
 [reddit]
+owner_username = SpezKilledApollo
+# Required by API rules. Lets staff know how to contact you directly via reddit
+# if your instance causes problems.
+
 slash_info = True
 # Allow expansion of inline references like `u/RandomRedditor` or `r/eyebleach`
 # (links are always expanded)
@@ -35,6 +39,13 @@ slash_info = True
 app_id = abcdef0123456789
 # Optional custom app ID for the reddit API
 ```
+
+`owner_username` is a relatively new setting, now required for full compliance
+with Reddit's API rules. It's used to build a user-agent string that lets Reddit
+staff easily contact you about your particular `sopel-reddit` plugin instance.
+
+Turn off `slash_info` if you don't want the plugin to react to plaintext user or
+subreddit name mentions outside of links.
 
 The `app_id` setting is provided mostly for future-proofing after [API policy
 changes announced by Reddit Inc. in April
