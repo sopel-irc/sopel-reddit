@@ -26,7 +26,7 @@ from sopel.tools import time
 
 if TYPE_CHECKING:
     from sopel import SopelWrapper
-    from sopel.triggers import Trigger
+    from sopel.trigger import Trigger
 
 
 PLUGIN_OUTPUT_PREFIX = '[reddit] '
