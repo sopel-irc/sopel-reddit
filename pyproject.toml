@@ -14,7 +14,7 @@ readme = { file=["README.md", "NEWS"], content-type="text/markdown" }
 
 [project]
 name = "sopel-reddit"
-version = "1.1.0"
+version = "1.2.0"
 description = "A reddit plugin for Sopel IRC bots."
 
 authors = [

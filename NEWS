@@ -1,5 +1,20 @@
 ## Changelog
 
+### 1.2.0
+
+Added:
+* **New required `owner_username` setting:** Your reddit username, so they can
+  contact you about any issues with your instance (#18)
+* Resolution of share links: the `/r/subname/s/GiBbErIsH` format reddit's
+  official apps started using (#16)
+
+Changed:
+* User-agent string now follows reddit's recommended format (#18)
+
+Meta:
+* Modernized package metadata (#17)
+
+
 ### 1.1.0
 
 Changed:
